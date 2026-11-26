@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Рецензия #{{ row.id }} — AI Doc Reviewer{% endblock %}
+{% block content %}
+<p><a href="/ui/reviews">← к списку рецензий</a></p>
+<h2>Рецензия #{{ row.id }}</h2>
+<p>
+  Документ: #{{ row.document_id }} · Создана: {{ row.created_at }}
+  {% if row.needs_review %}<span class="badge bad">требует проверки</span>
+  {% else %}<span class="badge good">готова</span>{% endif %}
+</p>
+{% if row.error %}<p class="error">Причины ручной проверки: {{ row.error }}</p>{% endif %}
+
+<h3>Краткое резюме</h3>
+<p>{{ review.summary }}</p>
+
+<h3>Риски</h3>
+<ul>
+  {% for risk in review.risks %}
+  <li class="risk-{{ risk.severity }}"><b>[{{ risk.severity }}]</b> {{ risk.description }}</li>
+  {% else %}
+  <li>Риски не указаны.</li>
+  {% endfor %}
+</ul>
+
+<h3>Вопросы заказчику</h3>
+<ul>
+  {% for q in review.questions_to_client %}
+  <li>{{ q }}</li>
+  {% else %}
+  <li>Вопросов нет.</li>
+  {% endfor %}
+</ul>
+
+<h3>Критерии приёмки</h3>
+<ul>
+  {% for c in review.acceptance_criteria %}
+  <li>{{ c }}</li>
+  {% else %}
+  <li>Критерии не указаны.</li>
+  {% endfor %}
+</ul>
+
+<h3>Чего не хватает</h3>
+<ul>
+  {% for m in review.missing_requirements %}
+  <li>{{ m }}</li>
+  {% else %}
+  <li>Критичных пробелов не отмечено.</li>
+  {% endfor %}
+</ul>
+
+<p class="export">
+  Экспорт: <a href="/reviews/{{ row.id }}/export.json">JSON</a> ·
+  <a href="/reviews/{{ row.id }}/export.csv">CSV</a>
+</p>
+{% endblock %}

@@ -1,0 +1,21 @@
+body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #f5f6f8; color: #222; }
+header { background: #1f2430; color: #fff; padding: 12px 24px; display: flex; align-items: center; gap: 24px; }
+header h1 { font-size: 20px; margin: 0; }
+header nav a { color: #9fd0ff; margin-right: 16px; text-decoration: none; }
+main { padding: 24px; max-width: 960px; margin: 0 auto; }
+.card { background: #fff; padding: 16px; border-radius: 8px; margin-bottom: 24px; }
+label { display: block; margin-bottom: 12px; }
+input, textarea { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+button { background: #2f6fed; color: #fff; border: 0; padding: 8px 14px; border-radius: 4px; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background: #eef1f5; }
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 12px; }
+.badge.bad { background: #ffd6d6; color: #a00; }
+.badge.good { background: #d6f5d6; color: #070; }
+.error { color: #a00; }
+.risk-high { color: #a00; }
+.risk-medium { color: #b60; }
+.risk-low { color: #555; }
+form.inline { display: inline; }
+.export a { margin-right: 8px; }
