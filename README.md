@@ -181,3 +181,16 @@ OpenAI SDK через ProxyApi, uvicorn, Docker.
 - История рецензий по документу и сравнение версий
 - Шаблоны ТЗ с критериями приёмки для заказчика
 - Роли и доступ: менеджер / эксперт / админ
+
+## Об авторе
+
+**Павел Эрдниев** ([@erdpav-cmd](https://github.com/erdpav-cmd)) — Python-разработчик
+с 15-летним опытом в экономике и государственном аудите (председатель КСП).
+Специализация: LLM-интеграции, автоматизация бизнес-процессов, FastAPI, SQLite, Docker.
+Понимаю бизнес-задачу заказчика с полуслова и считаю экономику решений.
+
+Другие проекты портфолио:
+- [llm-support-flow](https://github.com/erdpav-cmd/llm-support-flow) — автоматизация обращений «от входа до действия»
+- [ai-triage-service](https://github.com/erdpav-cmd/ai-triage-service) — классификация обращений с fallback-логикой
+
+Контакты: Telegram [@Erdpav](https://t.me/Erdpav) · erdpav@gmail.com
